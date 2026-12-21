@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17152b">
+  <meta name="description" content="Saheli Shield — a girls' safety, digital awareness and empowerment platform.">
+  <title>Saheli Shield | Your Safety, Your Power</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">S</span><span>saheli<span class="brand-light">shield</span><small>SAFETY • SUPPORT • STRENGTH</small></span></a>
+    <div class="side-label">YOUR SPACE</div>
+    <nav class="nav-list">
+      <button class="nav-link active" data-page="dashboard"><span>⌂</span> Overview</button>
+      <button class="nav-link" data-page="emergency"><span>✳</span> Emergency SOS <i class="live-dot"></i></button>
+      <button class="nav-link" data-page="journey"><span>⌖</span> Safe Journey</button>
+      <button class="nav-link" data-page="cyber"><span>◈</span> Cyber Safety</button>
+      <button class="nav-link" data-page="learn"><span>✧</span> Learn & Empower</button>
+      <button class="nav-link" data-page="contacts"><span>♡</span> Trusted Circle</button>
+      <button class="nav-link" data-page="help"><span>☏</span> Help & Support</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="side-note"><div class="note-icon">✦</div><b>You deserve to feel safe.</b><p>Knowledge is power. Reaching out is courage.</p></div>
+      <button class="nav-link" data-page="about"><span>ⓘ</span> About this project</button>
+      <div class="side-footer">MADE FOR A SAFER TOMORROW <span>♥</span></div>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="breadcrumb">SAHELI SHIELD <span>/</span> <b id="pageName">Overview</b></div>
+      <div class="top-actions"><span class="privacy-pill"><i></i> Private on this device</span><button class="avatar" title="Your profile">S</button></div>
+    </header>
+
+    <section class="page active" id="page-dashboard">
+      <div class="welcome-row"><div><div class="eyebrow">SUNDAY, DECEMBER 20, 2026 <span class="spark">✦</span></div><h1>Your safety, <em>your power.</em></h1><p class="subheading">A little more prepared. A little more confident. Every day.</p></div><div class="welcome-art"><div class="art-circle">✿</div><span>YOU ARE<br><b>NOT ALONE</b></span></div></div>
+      <div class="hero-card"><div class="hero-copy"><span class="hero-kicker">YOUR PERSONAL SAFETY SPACE</span><h2>Stay aware.<br>Stay connected.</h2><p>Tools, trusted people and verified support resources — together in one place.</p><button class="btn btn-white" data-go="emergency">Explore emergency tools <span>→</span></button></div><div class="hero-graphic"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="shield-emoji">🛡️</div><div class="float-tag tag-one">✦ You matter</div><div class="float-tag tag-two">♡ Stay connected</div></div></div>
+      <div class="section-heading"><div><div class="eyebrow">QUICK ACCESS</div><h2>What do you need today?</h2></div><span class="tiny-muted">Your tools, one tap away</span></div>
+      <div class="quick-grid">
+        <button class="quick-card sos-card" data-go="emergency"><span class="quick-icon">✳</span><span><b>Emergency SOS</b><small>Get help in an emergency</small></span><strong>→</strong></button>
+        <button class="quick-card" data-go="journey"><span class="quick-icon lavender">⌖</span><span><b>Plan a journey</b><small>Share your travel plan</small></span><strong>→</strong></button>
+        <button class="quick-card" data-go="cyber"><span class="quick-icon mint">◈</span><span><b>Online safety</b><small>Protect your digital self</small></span><strong>→</strong></button>
+        <button class="quick-card" data-go="contacts"><span class="quick-icon peach">♡</span><span><b>Trusted circle</b><small>Your people, your choice</small></span><strong>→</strong></button>
+      </div>
+      <div class="dashboard-columns">
+        <div class="panel"><div class="panel-head"><div><div class="eyebrow">BE PREPARED</div><h3>Your safety checklist</h3></div><span class="count-badge" id="checkCount">0/5</span></div><div class="progress-track"><div id="checkProgress"></div></div>
+          <div class="check-list" id="dashboardChecks">
+            <label><input type="checkbox" data-check="1"> Save an emergency contact</label><label><input type="checkbox" data-check="2"> Know the emergency number 112</label><label><input type="checkbox" data-check="3"> Share your journey with someone you trust</label><label><input type="checkbox" data-check="4"> Review your social media privacy</label><label><input type="checkbox" data-check="5"> Learn how to report cybercrime</label>
+          </div>
+        </div>
+        <div class="panel support-panel"><div class="eyebrow">NEED SOMEONE?</div><h3>Help is closer<br>than you think.</h3><p>Reach verified support services when you need guidance or urgent assistance.</p><div class="support-number"><span>Emergency response</span><b>112</b><a href="tel:112">Call now ↗</a></div><button class="text-btn" data-go="help">View all support services →</button></div>
+      </div>
+      <div class="quote-strip"><span>“</span><p>Safety is not a privilege. It is a right.</p><small>SAHELI SHIELD MANIFESTO</small></div>
+    </section>
+
+    <section class="page" id="page-emergency">
+      <div class="page-intro"><div class="eyebrow">BE READY • GET SUPPORT</div><h1>Emergency <em>support.</em></h1><p class="subheading">If you are in immediate danger, move to a safer public place if possible and contact emergency services.</p></div>
+      <div class="emergency-banner"><div><span class="hero-kicker">PAN-INDIA EMERGENCY RESPONSE</span><h2>Need urgent help?</h2><p>Use the official emergency number. This website cannot dispatch police or monitor your location.</p></div><a class="sos-call" href="tel:112"><span>✳</span><b>112</b><small>CALL EMERGENCY SERVICES</small></a></div>
+      <div class="two-col">
+        <div class="panel"><div class="eyebrow">YOUR SUPPORT NETWORK</div><h3>Send an SOS message</h3><p class="muted">Prepare a message for a trusted person. You choose whether to send it.</p>
+          <label class="field-label" for="sosName">Your name (optional)</label><input id="sosName" class="field" placeholder="Enter your name">
+          <label class="field-label" for="sosSituation">What is happening?</label><select id="sosSituation" class="field"><option value="I need help. Please call me.">I need help. Please call me.</option><option value="I feel unsafe. Please stay on the phone with me.">I feel unsafe. Please stay on the phone with me.</option><option value="I need someone to accompany me to a safe place.">I need someone to accompany me to a safe place.</option></select>
+          <button class="btn btn-primary full" id="prepareSOS">Prepare emergency message</button><div class="message-preview hidden" id="sosPreview"><b>Message preview</b><p id="sosMessage"></p><button class="btn btn-outline full" id="copySOS">Copy message</button><div class="small-help">You can paste this into SMS or a messaging app.</div></div>
+        </div>
+        <div class="panel"><div class="eyebrow">OPTIONAL LOCATION</div><h3>Share where you are</h3><p class="muted">Your location is requested only when you press the button. Browser permission is required.</p><div class="location-box"><div class="location-symbol">⌖</div><b id="locationStatus">Location not shared</b><small id="locationDetail">Nothing is being tracked in the background.</small></div><button class="btn btn-dark full" id="getLocation">Get my current location</button><button class="btn btn-outline full hidden" id="copyLocation">Copy location link</button></div>
+      </div>
+      <div class="notice"><b>Important:</b> Saheli Shield is a student prototype, not an emergency service. SOS actions open your phone's calling or messaging app; delivery and response are not guaranteed. Do not delay calling 112 in an emergency.</div>
+    </section>
+
+    <section class="page" id="page-journey">
+      <div class="page-intro"><div class="eyebrow">MOVE WITH CONFIDENCE</div><h1>Your journey, <em>your circle.</em></h1><p class="subheading">Plan your route and share your travel details with someone you trust.</p></div>
+      <div class="journey-layout"><div class="panel">
+        <div class="eyebrow">JOURNEY PLANNER</div><h3>Where are you headed?</h3>
+        <label class="field-label" for="fromPlace">Starting point</label><input id="fromPlace" class="field" placeholder="e.g. Home, Gurugram">
+        <label class="field-label" for="toPlace">Destination</label><input id="toPlace" class="field" placeholder="e.g. College, Delhi">
+        <div class="form-row"><div><label class="field-label" for="travelMode">Travel mode</label><select class="field" id="travelMode"><option value="transit">Public transport</option><option value="driving">Car / cab</option><option value="walking">Walking</option><option value="bicycling">Cycling</option></select></div><div><label class="field-label" for="arrivalTime">Expected arrival</label><input class="field" type="time" id="arrivalTime"></div></div>
+        <label class="field-label" for="journeyContact">Trusted contact (optional)</label><select class="field" id="journeyContact"><option value="">Choose a saved contact</option></select>
+        <button class="btn btn-primary full" id="planJourney">Create journey plan ↗</button>
+        <div class="journey-result hidden" id="journeyResult"><b>Journey plan ready</b><p id="journeySummary"></p><div class="button-row"><button class="btn btn-outline" id="openMaps">Open directions</button><button class="btn btn-dark" id="shareJourney">Share plan</button></div></div>
+      </div>
+      <div class="panel journey-side"><div class="journey-illustration">🧭</div><h3>A safer journey starts with a plan.</h3><ul class="tip-list"><li>✓ Check your route and transport details.</li><li>✓ Share your expected arrival time.</li><li>✓ Keep your phone charged.</li><li>✓ If you feel unsafe, move towards a staffed, well-lit public place and call for help.</li></ul><div class="notice compact">Map directions do not indicate that a route is safe. Check local conditions and use your judgement.</div></div></div>
+      <div class="panel checkin-panel"><div><div class="eyebrow">ARRIVAL CHECK-IN</div><h3>Let your circle know you arrived.</h3><p class="muted">A simple reminder for you to confirm your arrival.</p></div><button class="btn btn-outline" id="arrivedBtn">I've arrived safely ✓</button></div>
+    </section>
+
+    <section class="page" id="page-cyber">
+      <div class="page-intro"><div class="eyebrow">YOUR DIGITAL LIFE MATTERS</div><h1>Own your <em>online space.</em></h1><p class="subheading">Recognise harmful behaviour, protect your accounts and know where to report.</p></div>
+      <div class="cyber-hero"><div><span class="hero-kicker">DIGITAL SAFETY TOOLKIT</span><h2>Your boundaries<br>belong online too.</h2><p>Harassment, impersonation and non-consensual image sharing are not your fault.</p></div><div class="cyber-art">◈</div></div>
+      <div class="section-heading"><div><div class="eyebrow">KNOW THE SIGNS</div><h2>What should you watch for?</h2></div></div>
+      <div class="cyber-grid"><article class="cyber-card"><span>01</span><div class="cyber-icon">👤</div><h3>Fake profiles</h3><p>Someone copies your photos or identity to impersonate you.</p><b>Protect yourself</b><small>Report the account, save its profile URL and alert trusted people.</small></article><article class="cyber-card"><span>02</span><div class="cyber-icon">📩</div><h3>Cyberstalking</h3><p>Repeated unwanted messages, monitoring or threats online.</p><b>Protect yourself</b><small>Keep records, block when safe, review privacy and seek support.</small></article><article class="cyber-card"><span>03</span><div class="cyber-icon">🪞</div><h3>Deepfakes & image abuse</h3><p>Manipulated or intimate images shared without consent.</p><b>Protect yourself</b><small>Preserve URLs and evidence safely; report through official channels.</small></article><article class="cyber-card"><span>04</span><div class="cyber-icon">🔐</div><h3>Account takeover</h3><p>Someone gains access to your account or personal information.</p><b>Protect yourself</b><small>Change passwords from a trusted device and enable 2-step verification.</small></article></div>
+      <div class="two-col"><div class="panel"><div class="eyebrow">EVIDENCE CHECKLIST</div><h3>Before you report</h3><p class="muted">Tick off what you can safely preserve. Never put yourself at risk to collect evidence.</p><div class="check-list evidence-list"><label><input type="checkbox"> Screenshot messages / profile (if safe)</label><label><input type="checkbox"> Save profile or post URL</label><label><input type="checkbox"> Note dates and times</label><label><input type="checkbox"> Keep original messages; don't edit evidence</label><label><input type="checkbox"> Tell a trusted adult / person</label></div><a class="btn btn-primary full link-button" href="https://cybercrime.gov.in/" target="_blank" rel="noopener">Visit National Cyber Crime Portal ↗</a></div>
+      <div class="panel"><div class="eyebrow">REPORT & GET HELP</div><h3>You do not have to handle it alone.</h3><p class="muted">For cybercrime complaints use the official portal. For immediate danger call 112.</p><div class="resource-row"><b>Cyber Crime Helpline</b><strong>1930</strong></div><div class="resource-row"><b>Women Helpline</b><strong>181</strong></div><div class="resource-row"><b>Emergency</b><strong>112</strong></div><a class="text-btn" href="https://cybercrime.gov.in/" target="_blank" rel="noopener">Open official reporting portal →</a></div></div>
+    </section>
+
+    <section class="page" id="page-learn">
+      <div class="page-intro"><div class="eyebrow">KNOWLEDGE BUILDS CONFIDENCE</div><h1>Learn. Know. <em>Empower.</em></h1><p class="subheading">Short lessons to help you make informed choices and support others.</p></div>
+      <div class="learning-grid">
+        <article class="lesson-card"><div class="lesson-art pink-art">♡</div><div class="lesson-content"><span class="lesson-tag">PERSONAL SAFETY</span><h3>Boundaries & consent</h3><p>You have the right to say no. Consent must be freely given, informed and reversible.</p><button class="text-btn lesson-open" data-lesson="consent">Read 2-minute lesson →</button></div></article>
+        <article class="lesson-card"><div class="lesson-art purple-art">⚖</div><div class="lesson-content"><span class="lesson-tag">KNOW YOUR RIGHTS</span><h3>Where to seek help</h3><p>Understand helplines, child protection support and legal aid options.</p><button class="text-btn lesson-open" data-lesson="rights">Read 2-minute lesson →</button></div></article>
+        <article class="lesson-card"><div class="lesson-art green-art">⌁</div><div class="lesson-content"><span class="lesson-tag">DIGITAL WELLBEING</span><h3>Secure your accounts</h3><p>Small privacy habits can make your digital life safer.</p><button class="text-btn lesson-open" data-lesson="digital">Read 2-minute lesson →</button></div></article>
+      </div>
+      <div class="quiz-panel"><div><div class="eyebrow">TEST YOUR KNOWLEDGE</div><h2>Ready for a quick safety check?</h2><p>Take a 5-question quiz and see what you've learned.</p></div><button class="btn btn-primary" id="startQuiz">Start the quiz ↗</button></div>
+      <div class="panel quiz-box hidden" id="quizBox"><div class="quiz-top"><span class="eyebrow" id="quizProgress">QUESTION 1 OF 5</span><span class="count-badge" id="quizScore">0 correct</span></div><h3 id="quizQuestion"></h3><div id="quizOptions" class="quiz-options"></div><div id="quizFeedback" class="quiz-feedback hidden"></div><button class="btn btn-primary" id="nextQuestion" disabled>Next question →</button></div>
+      <div class="lesson-modal hidden" id="lessonModal"><div class="modal-card"><button class="modal-close" id="closeLesson">×</button><div class="eyebrow">SAHELI LEARNING</div><h2 id="lessonTitle"></h2><div id="lessonBody"></div></div></div>
+    </section>
+
+    <section class="page" id="page-contacts">
+      <div class="page-intro"><div class="eyebrow">YOUR PEOPLE • YOUR CHOICE</div><h1>Your trusted <em>circle.</em></h1><p class="subheading">Save people you feel comfortable reaching out to. Your contacts stay in this browser.</p></div>
+      <div class="two-col contacts-layout"><div class="panel"><div class="eyebrow">ADD A SUPPORT PERSON</div><h3>Build your circle</h3><form id="contactForm"><label class="field-label" for="contactName">Contact name</label><input class="field" id="contactName" required maxlength="40" placeholder="e.g. Mom, Friend, Teacher"><label class="field-label" for="contactPhone">Mobile number</label><input class="field" id="contactPhone" class="field" type="tel" required inputmode="tel" pattern="[+0-9 ()-]{8,18}" placeholder="+91 98765 43210"><label class="field-label" for="contactRelation">Relationship</label><select class="field" id="contactRelation"><option>Family</option><option>Friend</option><option>Teacher</option><option>Colleague</option><option>Other</option></select><button class="btn btn-primary full" type="submit">+ Add trusted contact</button></form><div class="small-help">Only add people you personally trust. Avoid shared/public devices.</div></div><div class="panel"><div class="eyebrow">YOUR SUPPORT NETWORK</div><h3>People you can reach</h3><div id="contactList" class="contact-list"><div class="empty-state">♡<b>Your circle starts here</b><small>Add a trusted person using the form.</small></div></div></div></div>
+      <div class="notice">Privacy note: this demo stores contacts in your browser's local storage. It has no secure server, account login or encrypted cloud backup. Do not use it on a shared device if that could put you at risk.</div>
+    </section>
+
+    <section class="page" id="page-help">
+      <div class="page-intro"><div class="eyebrow">VERIFIED SUPPORT DIRECTORY</div><h1>Help is <em>here for you.</em></h1><p class="subheading">Keep these official support options handy. If you are in immediate danger, call 112.</p></div>
+      <div class="help-feature"><div><span class="hero-kicker">24 × 7 EMERGENCY RESPONSE</span><h2>One number to remember.</h2><p>For urgent police, fire or medical emergency response across India.</p></div><a href="tel:112" class="help-call">112 <small>CALL NOW ↗</small></a></div>
+      <div class="help-grid">
+        <article class="help-card"><div class="help-icon">♡</div><span>WOMEN IN DISTRESS</span><h3>Women Helpline</h3><strong>181</strong><p>Support, information and referral to emergency services / One Stop Centres.</p><a href="tel:181">Call 181 ↗</a></article>
+        <article class="help-card"><div class="help-icon">✿</div><span>CHILDREN IN NEED</span><h3>Child Helpline</h3><strong>1098</strong><p>Support for children in need of care and protection.</p><a href="tel:1098">Call 1098 ↗</a></article>
+        <article class="help-card"><div class="help-icon">◈</div><span>ONLINE OFFENCES</span><h3>Cyber Crime</h3><strong>1930</strong><p>Cybercrime helpline. You can also submit a complaint on the official portal.</p><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">Report online ↗</a></article>
+        <article class="help-card"><div class="help-icon">⚖</div><span>LEGAL SUPPORT</span><h3>Legal Aid (NALSA)</h3><strong>15100</strong><p>National Legal Services Authority legal aid helpline.</p><a href="tel:15100">Call 15100 ↗</a></article>
+      </div>
+      <div class="notice">Helpline availability, routing and response may vary by location and service. For children, a trusted adult can help contact the appropriate service. For women, 181 provides support and referral; 112 is for immediate emergencies. <a href="https://www.wcd.gov.in/public/women/help" target="_blank" rel="noopener">Verify Women Helpline details</a>.</div>
+    </section>
+
+    <section class="page" id="page-about">
+      <div class="page-intro"><div class="eyebrow">THE IDEA BEHIND THE PLATFORM</div><h1>Safety is a <em>shared responsibility.</em></h1><p class="subheading">Saheli Shield brings awareness, preparation and support into one accessible digital space.</p></div>
+      <div class="panel about-panel"><div class="eyebrow">THE PROBLEM</div><h2>Safety challenges don't stop at the street.</h2><p>Girls and women may face harassment in public spaces, unsafe journeys, online stalking, impersonation and non-consensual image abuse. Knowing where to seek help can be difficult, especially when support information is scattered.</p><div class="eyebrow">OUR APPROACH</div><div class="approach-grid"><div><b>01 · PREVENT</b><p>Build awareness through practical learning and safety checklists.</p></div><div><b>02 · PREPARE</b><p>Plan journeys, identify trusted contacts and keep help numbers accessible.</p></div><div><b>03 · CONNECT</b><p>Make it easier to contact trusted people and official services.</p></div><div><b>04 · EMPOWER</b><p>Share digital safety guidance and official reporting pathways.</p></div></div></div>
+      <div class="panel"><div class="eyebrow">TECHNOLOGY & LIMITATIONS</div><h3>Built with web fundamentals</h3><p class="muted">HTML structures the platform, CSS creates the responsive interface, and JavaScript powers local interactions, browser storage, location permission and share links.</p><div class="tech-pills"><span>HTML5</span><span>CSS3</span><span>Vanilla JavaScript</span><span>LocalStorage</span><span>Geolocation API</span><span>Web Share API</span></div><div class="notice">This is a frontend prototype, not a verified safety service. It does not dispatch emergency responders, continuously track a user, validate a route's safety, store reports for authorities or provide live police data. A production deployment needs a secure backend, privacy/security review, verified local partners and formal service integration.</div></div>
+    </section>
+    <footer class="footer"><span>© 2026 SAHELI SHIELD</span><span>BUILT WITH CARE <b>♥</b> FOR A SAFER INDIA</span></footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body></html>
